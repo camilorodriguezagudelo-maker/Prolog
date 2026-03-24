@@ -1,0 +1,4 @@
+estudiante(1002,510,600).
+estudiante(1003,540,0).
+estudiante(2001,630,0).
+estudiante(1001,480,690).
